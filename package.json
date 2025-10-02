@@ -1,0 +1,15 @@
+{
+  "name": "pandabox-prettier-bug",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for @pandabox/prettier-plugin crash",
+  "private": true,
+  "scripts": {
+    "prettier": "prettier . --write",
+    "prettier:check": "prettier . --check"
+  },
+  "devDependencies": {
+    "@casl/ability": "^6.7.1",
+    "@pandabox/prettier-plugin": "^1.0.0",
+    "prettier": "^3.6.2"
+  }
+}
